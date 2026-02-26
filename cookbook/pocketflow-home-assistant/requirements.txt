@@ -1,0 +1,10 @@
+pocketflow>=0.0.1
+requests>=2.31.0
+PyYAML>=6.0.1
+
+# LLM provider SDKs — install only the one(s) you plan to use.
+# The provider functions import their SDK lazily, so unused
+# packages are not required at runtime.
+openai>=1.0.0              # also used by the 'groq' provider (OpenAI-compatible)
+anthropic>=0.34.0
+# google-generativeai>=0.7.0   # uncomment for LLM_PROVIDER=gemini
