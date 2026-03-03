@@ -1,0 +1,4 @@
+pocketflow>=0.0.1
+openai>=1.0.0        # LLM calls
+requests>=2.25.1     # HTTP page fetching
+PyYAML>=6.0.2        # Parsing structured LLM output
